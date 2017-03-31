@@ -2,7 +2,7 @@
 
 Arduino is used for integrating qcw with external devices. It reads the status of the key and sends it to PC using the embedded serial port, it produces the sound of manipulation using a small speaker and it shows which key is pressed, if using a paddle key, with 2 leds.
 
-##External circuit
+## External circuit
 Altough the included Arduino sketch is designed for using this system even without a PC, using just an external power supply (like a simple USB powerbank), it requires to build a simple circuit with few resistors and/or leds to grant proper voltage levels on used pins and to display key pressing informations.
 
 All input pins require a pull-down resistor between arduino pin and ground to avoid floating pin voltage.
